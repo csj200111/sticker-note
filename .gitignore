@@ -1,0 +1,9 @@
+# Build
+build/
+*.o
+*.out
+
+# Editor
+.vscode/
+.idea/
+*.swp
