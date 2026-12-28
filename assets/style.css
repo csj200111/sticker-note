@@ -1,0 +1,19 @@
+textview.sticker-note {
+    background-color: #fff3a8;
+    color: #39331f;
+    caret-color: #39331f;
+    font-size: 16px;
+    padding: 14px 16px;
+    border: 1px solid #dfcb71;
+    border-radius: 10px;
+}
+
+textview.sticker-note text {
+    background-color: transparent;
+    color: inherit;
+}
+
+textview.sticker-note text selection {
+    background-color: #725621;
+    color: #ffffff;
+}
